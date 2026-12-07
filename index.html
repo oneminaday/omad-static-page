@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Minute a Day</title>
+<meta name="description" content="After 843 days, all hostages have returned.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="One Minute a Day">
+<meta property="og:description" content="After 843 days we can finally say that all hostages have returned.">
+<meta property="og:image" content="logo_nocall.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: #fff;
+    color: #fff;
+    font-family: "Open Sans", "Noto Sans", "Segoe UI", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  header {
+    height: clamp(120px, 17.5vw, 188px);
+    padding: 0.25rem 0 0 0.25rem;
+  }
+  header img {
+    display: block;
+    height: 100%;
+    width: auto;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  .message {
+    /* dark paper texture drawn in CSS: base color plus faint noise */
+    background-color: #121212;
+    background-image:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"),
+      radial-gradient(ellipse at 20% 30%, #1d1d1d 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 70%, #1a1a1a 0%, transparent 55%);
+    padding: clamp(1.75rem, 4vw, 3rem) 1.5rem;
+    text-align: center;
+  }
+  .message .inner { max-width: 720px; margin: 0 auto; }
+  h1 {
+    margin: 0 0 1.4rem;
+    font-size: clamp(2rem, 5vw, 2.6rem);
+    font-weight: 800;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    line-height: 1.1;
+  }
+  p {
+    margin: 0 0 1.25rem;
+    font-size: clamp(1rem, 2.1vw, 1.1rem);
+    font-weight: 600;
+    line-height: 1.55;
+  }
+  p:last-child { margin-bottom: 0; }
+
+  .torn {
+    display: block;
+    width: 100%;
+    height: auto;
+    min-height: 140px;
+    object-fit: cover;
+    object-position: top;
+  }
+  .spacer { height: 3rem; }
+</style>
+</head>
+<body>
+  <header>
+    <img src="logo_nocall.jpeg" alt="1 Min a Day logo">
+  </header>
+
+  <main>
+    <section class="message">
+      <div class="inner">
+        <h1>Finally home</h1>
+        <p>After 843 days we can finally say that all hostages have returned. Our hearts go out to the families of the fallen, and we wish to honor their memory.</p>
+        <p>Many thanks to all those that contributed to this effort. May there not be a need for such an initiative in the future.</p>
+      </div>
+    </section>
+    <img class="torn" src="footerbg.png" alt="">
+  </main>
+  <div class="spacer"></div>
+</body>
+</html>
